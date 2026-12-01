@@ -7,7 +7,7 @@ I am a recent Computer Science Graduate from the University of Toronto 🇨🇦,
 
 - 🔭 I’m currently working as a Software Engineer
 - 🌱 I’m currently learning Photography
-- 💬 Ask me about System Architecture, Backend Development
+- 💬 Ask me about System Architecture, Backend Development, DevOps
 - ⚡ Enjoy solving challenging problems and turning ideas into reality
 
 📫 Always open to connecting, collaborating, and learning from others!
